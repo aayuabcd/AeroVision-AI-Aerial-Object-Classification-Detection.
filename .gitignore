@@ -1,0 +1,36 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Dataset files
+datasets/*
+!datasets/README.md
+
+# Model weights
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+
+# Generated files
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
