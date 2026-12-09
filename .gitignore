@@ -34,3 +34,9 @@ datasets/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Temporary downloads
+*.crdownload
+
+runs/
+
