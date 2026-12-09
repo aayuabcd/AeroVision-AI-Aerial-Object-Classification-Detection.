@@ -1,0 +1,10 @@
+
+path: D:/AeroVision-AI/datasets/detection
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Bird
+  1: Drone
